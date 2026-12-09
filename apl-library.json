@@ -1,20 +1,20 @@
 {
-  "name": "rcsb_api",
-  "package": "rcsb-api",
-  "version": "1.0.0",
-  "title": "مكتبة rcsb_api — مكتبة rcsbapi للغة APL للغة APL",
-  "description": "مكتبة rcsbapi للغة APL. كلمات عربية للغة APL تلف حزمة rcsbapi.",
-  "entry": "rcsb_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rcsb-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rcsb_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rcsb_api"
+ "name": "rcsb_api",
+ "package": "rcsb-api",
+ "version": "1.0.0",
+ "title": "مكتبة rcsb_api للغة APL",
+ "description": "مكتبة rcsbapi للغة APL. كلمات عربية للغة APL تلف حزمة rcsbapi.",
+ "entry": "rcsb_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rcsb-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rcsb_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rcsb_api"
 }
